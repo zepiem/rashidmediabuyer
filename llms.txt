@@ -1,6 +1,6 @@
 # Rashid Media Buyer
 
-> Rashid Khaliq (Rashid Media Buyer) is an expert media buyer and Meta ads specialist with 3+ years of experience and 100+ clients. He runs Meta (Facebook & Instagram), Google, TikTok and Snapchat ads for e-commerce brands and local service businesses (roofing, HVAC, construction, real estate, restaurants, home services) in the UK, US, Canada, Australia, Europe and the Gulf, sets up Facebook Pixel, Conversions API, Google Tag Manager and GA4 tracking, and connects lead ads to CRMs with Zapier, Make, HubSpot and GoHighLevel.
+> Rashid Khaliq (Rashid Media Buyer) is an expert media buyer and Meta ads specialist with 4+ years of experience and 100+ clients. He runs Meta (Facebook & Instagram), Google, TikTok and Snapchat ads for e-commerce brands and local service businesses (roofing, HVAC, construction, real estate, restaurants, home services) in the UK, US, Canada, Australia, Europe and the Gulf, sets up Facebook Pixel, Conversions API, Google Tag Manager and GA4 tracking, and connects lead ads to CRMs with Zapier, Make, HubSpot and GoHighLevel.
 
 Key facts:
 - Name: Rashid Khaliq (sells as "Abdul Rashid" on Fiverr)
@@ -20,6 +20,8 @@ Key facts:
 - [Roofing Ads Case Study: Meier & Sons Roofing (Meta Calls + Google Search)](https://rashidmediabuyer.com/meier-sons-roofing-case-study): Meta call ads and Google Search ads for a Bay Area roofer.
 - [Google Ads Case Study: Tyre Shop in Australia (Search + Performance Max)](https://rashidmediabuyer.com/tyre-shop-google-ads): Search and Performance Max campaigns at A$1.50 average cost per click.
 - [Website Lead Generation Case Study: 725 Leads Under $12 per Lead](https://rashidmediabuyer.com/website-lead-generation-case-study): Two lead generation accounts: 531 leads at $8.14 and 194 leads at $11.25.
+- [Travel Lead Generation Case Study: 5,402 Leads with Meta Lead Ads](https://rashidmediabuyer.com/uk-travel-lead-generation-case-study): 5,402 Meta lead form leads for a UK holiday agency across 6 campaigns in 13 months, with one broad multi-destination ad set bringing 4,103 leads.
+- [TikTok Ads Case Study: 5,644 Conversions at 2.46 ROAS (UK E-commerce)](https://rashidmediabuyer.com/tiktok-ads-ecommerce-case-study): TikTok ads for a UK e-commerce brand: 5,644 conversions from £80,175 spend across 89 campaigns at £14.21 per acquisition and 2.46 ROAS.
 
 ## Services
 - [E-commerce Sales Ads](https://rashidmediabuyer.com/ecommerce-ads): Meta, Google Shopping and TikTok campaigns built to sell products profitably for Shopify and WooCommerce brands.
